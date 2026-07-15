@@ -1,0 +1,60 @@
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:var(--font-family);
+
+    background:var(--white);
+
+    color:var(--text-primary);
+
+    min-height:100vh;
+
+    line-height:1.6;
+
+    -webkit-font-smoothing:antialiased;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button,
+input,
+textarea,
+select{
+
+    font:inherit;
+
+    outline:none;
+}
+
+button{
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+}
+
+ul{
+
+    list-style:none;
+}

@@ -1,0 +1,51 @@
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:.5rem;
+
+    padding:.9rem 1.3rem;
+
+    border-radius:var(--radius-md);
+
+    transition:var(--transition);
+
+    font-weight:600;
+}
+
+.btn-primary{
+
+    background:var(--ug-blue);
+
+    color:white;
+}
+
+.btn-primary:hover{
+
+    background:var(--ug-blue-dark);
+}
+
+.btn-secondary{
+
+    background:white;
+
+    border:1px solid var(--border-color);
+
+    color:var(--ug-blue);
+}
+
+.btn-secondary:hover{
+
+    background:var(--bg-light);
+}
+
+.btn-danger{
+
+    background:var(--danger);
+
+    color:white;
+}

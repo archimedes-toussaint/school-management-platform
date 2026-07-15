@@ -1,0 +1,44 @@
+.form-group{
+
+    margin-bottom:1.25rem;
+}
+
+.form-label{
+
+    display:block;
+
+    margin-bottom:.45rem;
+
+    font-weight:600;
+}
+
+.form-control{
+
+    width:100%;
+
+    padding:.95rem 1rem;
+
+    border:1px solid var(--border-color);
+
+    border-radius:var(--radius-md);
+
+    transition:var(--transition);
+
+    background:white;
+}
+
+.form-control:focus{
+
+    border-color:var(--ug-blue);
+
+    box-shadow:0 0 0 3px rgba(21,61,112,.12);
+}
+
+.form-check{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.65rem;
+}

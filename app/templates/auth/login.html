@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+{% block title %}
+Sign In | School Management System
+{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/pages/auth.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<div class="auth-wrapper">
+
+    <div class="login-card">
+
+        <div class="login-header">
+
+            <img
+                src="{{ url_for('static', filename='images/logo.png') }}"
+                alt="School Logo"
+                class="logo">
+
+            <h1>School Management System</h1>
+
+            <p>
+                Sign in to continue
+            </p>
+
+        </div>
+
+        <form method="POST" novalidate>
+
+            {{ form.hidden_tag() }}
+
+            <div class="form-group">
+
+                {{ form.email.label(class="form-label") }}
+
+                {{ form.email(class="form-control") }}
+
+                {% for error in form.email.errors %}
+                    <small class="text-danger">{{ error }}</small>
+                {% endfor %}
+
+            </div>
+
+            <div class="form-group">
+
+                {{ form.password.label(class="form-label") }}
+
+                <div class="password-wrapper">
+
+                    {{ form.password(
+                        class="form-control",
+                        id="password"
+                    ) }}
+
+                    <button
+                        type="button"
+                        id="togglePassword"
+                        class="password-toggle">
+
+                        👁
+
+                    </button>
+
+                </div>
+
+                {% for error in form.password.errors %}
+                    <small class="text-danger">{{ error }}</small>
+                {% endfor %}
+
+            </div>
+
+            <div class="login-options">
+
+                <label class="remember">
+
+                    {{ form.remember_me }}
+
+                    Remember Me
+
+                </label>
+
+                <a href="{{ url_for('auth.forgot_password') }}">
+
+                    Forgot Password?
+
+                </a>
+
+            </div>
+
+            {{ form.submit(
+                class="btn btn-primary login-btn"
+            ) }}
+
+        </form>
+
+        <div class="login-footer">
+
+            <small>
+
+                © {{ current_year }}
+
+                School Management System
+
+            </small>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+
+<script src="{{ url_for('static',
+filename='js/auth.js') }}"></script>
+
+{% endblock %}

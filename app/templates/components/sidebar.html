@@ -1,0 +1,19 @@
+<ul class="sidebar">
+
+{% for item in sidebar %}
+
+<li>
+
+<a href="{{ url_for(item.endpoint) }}">
+
+<i class="{{ item.icon }}"></i>
+
+{{ item.title }}
+
+</a>
+
+</li>
+
+{% endfor %}
+
+</ul>

@@ -1,0 +1,19 @@
+from argon2 import PasswordHasher
+
+ph = PasswordHasher()
+
+
+def hash_password(password: str):
+
+    return ph.hash(password)
+
+
+def verify_password(hash_value: str, password: str):
+
+    try:
+
+        return ph.verify(hash_value, password)
+
+    except Exception:
+
+        return False

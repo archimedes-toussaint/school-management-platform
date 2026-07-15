@@ -1,0 +1,37 @@
+h1{
+
+    font-size:var(--font-3xl);
+
+    font-weight:700;
+}
+
+h2{
+
+    font-size:var(--font-2xl);
+
+    font-weight:700;
+}
+
+h3{
+
+    font-size:var(--font-xl);
+
+    font-weight:600;
+}
+
+h4{
+
+    font-size:var(--font-lg);
+
+    font-weight:600;
+}
+
+p{
+
+    color:var(--text-secondary);
+}
+
+small{
+
+    color:var(--text-secondary);
+}
